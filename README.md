@@ -1,7 +1,7 @@
 # Modelos-QSAR
 Desarrollo de modelos QSAR para la optimización de cumarinas inhibidoras de MAO-B
 
-##Base de datos
+## Base de datos
 El primer paso en la creación de un modelo QSAR es generar una base
 de datos sin errores y homogénea. Primeramente, incluiremos una serie de
 compuestos químicos con un mismo mecanismo de acción frente a una diana; y sus
@@ -53,11 +53,3 @@ probabilidad y a puntos de decisión.
 Análisis de resultados para comparar que modelos nos permiten predecir mejor la actividad
 de estos compuestos y la posible comparación con otro tipo de estudios como puede ser 
 el docking que nos permita verificar nuestros resultados.
-
-
-
-
-
-
-
-## Conclusiones
